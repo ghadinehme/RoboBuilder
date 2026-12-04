@@ -5,7 +5,7 @@
 > Ghadi Nehme<sup>1</sup>, Dahyun Nam<sup>1</sup>, Akshay Govind Srinivasan<sup>1</sup>, Faez Ahmed<sup>1</sup> <br>
 > <sup>1</sup>Massachusetts Institute of Technology
 
-[![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.23855) [![Project Page](https://img.shields.io/badge/Project-Website-green)](https://ghadinehme.com/robobuilder.github.io/) [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-RoboBuilder-orange)](https://huggingface.co/datasets/DeCoDELab/RoboBuilder)
+[![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.23855) [![Project Page](https://img.shields.io/badge/Project-Website-green)](https://ghadinehme.com/robobuilder.github.io/) [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-RoboBuilder-orange)](https://huggingface.co/datasets/DeCoDELab/RoboBuilder) [![HF Paper](https://img.shields.io/badge/%F0%9F%A4%97%20Paper-Hugging%20Face-yellow)](https://huggingface.co/papers/2611.23855)
 
 </div>
 
@@ -137,6 +137,19 @@ robobuilder score runs/opus --name opus                                # its lea
 - [real_world/README.md](real_world/README.md): building the courses, printing, the IR emitter and bridge, running
   and filming a real crossing; [real_world/controller](real_world/controller/README.md) is a browser controller that
   runs designs on the real course, films each try and logs the results.
+
+---
+
+## More from this line of work
+
+| Project | Links |
+|---|---|
+| 📐 **[StepCAD](https://github.com/ghadinehme/StepCAD)** (NeurIPS 2026): mesh → editable CAD with an LLM policy + tree search | [project page](https://ghadinehme.com/stepcad.github.io/) |
+| 🎬 **[VideoCAD](https://github.com/ghadinehme/VideoCAD)** (NeurIPS 2025): learning CAD UI interactions from 41K+ videos | [project page](https://ghadinehme.com/videocad.github.io/) |
+| 🔧 **[CADFit](https://github.com/ghadinehme/CADFit)** (ICML 2026): precise mesh → CAD with hybrid optimization | [project page](https://ghadinehme.com/cadfit.github.io/) |
+| 🚗 **[LAMP](https://github.com/ghadinehme/LAMP)** (ICML 2026): parameter-controlled 3D generation from few examples | [project page](https://ghadinehme.com/lamp.github.io/) |
+
+Follow updates: [ghadinehme.com](https://ghadinehme.com) · [X @GhadiNehme123](https://x.com/GhadiNehme123) · [LinkedIn](https://www.linkedin.com/in/ghadi-nehme/)
 
 ---
 
